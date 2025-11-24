@@ -1,0 +1,48 @@
+# ========== BACKEND (Java/Spring Boot) ==========
+backend/target/
+backend/.mvn/
+backend/mvnw
+backend/mvnw.cmd
+backend/.idea/
+backend/*.iml
+backend/.settings/
+backend/.project
+backend/.classpath
+
+# Python
+backend/venv/
+backend/__pycache__/
+backend/*.pyc
+backend/*.pyo
+backend/*.egg-info/
+
+# Arquivos temporários
+backend/*.log
+backend/*.jpg
+backend/*.png
+backend/*.jpeg
+
+# ========== MOBILE (React Native/Expo) ==========
+mobile/node_modules/
+mobile/.expo/
+mobile/.expo-shared/
+mobile/dist/
+mobile/npm-debug.*
+mobile/*.jks
+mobile/*.p8
+mobile/*.p12
+mobile/*.key
+mobile/*.mobileprovision
+mobile/*.orig.*
+mobile/web-build/
+
+# Metro
+mobile/.metro-health-check*
+
+# ========== GERAL ==========
+.DS_Store
+*.swp
+*.swo
+*~
+.env
+.env.local
